@@ -214,7 +214,7 @@
 
             <div class="input-group">
                 <label for="kelas">Kelas</label>
-                <input type="text" id="kelas" name="kelas" placeholder="Contoh: 12.2A.12" required>
+                <input type="text" id="kelas" name="kelas" placeholder="Contoh: 12.2A.19" required>
             </div>
 
             <div class="input-group">
